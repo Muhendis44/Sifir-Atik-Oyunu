@@ -1,0 +1,14 @@
+.vscode/
+build/
+dist/
+Sıfır Atık Oyunu.spec
+__pycache__/
+ham_resimler/
+oyuncak_resimler/
+ana_yapi.py
+gelistirme.py
+oyuncak_yapici.py
+sifir_atik_eski.py
+sonlar.py
+oyuncak_yapici.py
+temiz_resimler/
